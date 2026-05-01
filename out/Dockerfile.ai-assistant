@@ -1,0 +1,4 @@
+FROM alpine:3.20
+WORKDIR /tmp
+COPY *.tar.gz /tmp/plugin.tar.gz
+RUN mkdir -p /plugins && tar -xzf /tmp/plugin.tar.gz -C /plugins
